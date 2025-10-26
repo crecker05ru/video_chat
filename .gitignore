@@ -1,0 +1,10 @@
+node_modules/
+client/node_modules/
+dist/
+client/dist/
+*.log
+.DS_Store
+.env
+.idea/
+*.swp
+*.swo
